@@ -1,0 +1,14 @@
+[
+  {"kind": "Listing", "data": {"children": [
+    {"kind": "t3", "data": {"id": "1pk3c9z", "title": "Show r/programming: a tiny <parser>", "author": "someone_1", "created_utc": 1797040800.0, "num_comments": 5, "is_self": false, "url": "https://example.com/parser", "selftext": "", "selftext_html": "<!-- SC_OFF --><div class=\"md\"><p>Source &amp; docs are on <a href=\"https://github.com/x/parser\">GitHub</a>.</p>\n</div><!-- SC_ON -->", "archived": false, "locked": false}}
+  ]}},
+  {"kind": "Listing", "data": {"children": [
+    {"kind": "t1", "data": {"id": "k1a", "author": "alice", "created_utc": 1797041000.0, "parent_id": "t3_1pk3c9z", "body": "Nice", "body_html": "<div class=\"md\"><p>Nice work.</p>\n\n<blockquote>\n<p>a tiny <code>&lt;parser&gt;</code></p>\n</blockquote>\n\n<p>Does it handle <em>unicode</em>?</p>\n</div>",
+      "replies": {"kind": "Listing", "data": {"children": [
+        {"kind": "t1", "data": {"id": "k1c", "author": "someone_1", "created_utc": 1797041300.0, "parent_id": "t1_k1a", "body": "Yes", "body_html": "<div class=\"md\"><p>Yes, see <a href=\"/r/programming/wiki/faq\">the FAQ</a> and <span class=\"md-spoiler-text\">tests</span>.</p>\n\n<pre><code>parse(&quot;é&quot;)\n=&gt; ok\n</code></pre>\n</div>", "replies": ""}},
+        {"kind": "more", "data": {"count": 2, "id": "k1e", "children": ["k1e", "k1f"], "parent_id": "t1_k1a"}}
+      ]}}}},
+    {"kind": "t1", "data": {"id": "k1b", "author": "[deleted]", "created_utc": 1797041100.0, "parent_id": "t3_1pk3c9z", "body": "[removed]", "body_html": "<div class=\"md\"><p>[removed]</p>\n</div>", "replies": ""}},
+    {"kind": "more", "data": {"count": 0, "id": "_", "children": [], "parent_id": "t1_k1b"}}
+  ]}}
+]
