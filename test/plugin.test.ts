@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { createTestContext, readManifest, runResolveUrl, runThread, runThreadList } from 'siki-site-plugin-sdk/testing'
+import { createTestContext, readManifest, runResolveUrl, runThread, runThreadList } from '@romtenma/siki-site-plugin-sdk/testing'
 import plugin, { htmlToBody, mediaUrl } from '../src/index'
 
 // The fixtures are small hand-written files in the shape of Reddit's JSON (the pages'
